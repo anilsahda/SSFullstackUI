@@ -27,6 +27,7 @@ function RadioButton() {
         </div>
         <div className="row mb-3 text-center">
           <div className="col">
+            Gender
             <input type="radio" name="gender" checked  /> Male
             <input type="radio" name="gender" /> Female
             <input type="radio" name="gender" /> Other
@@ -41,4 +42,4 @@ function RadioButton() {
   )
 }
 
-export default RadioButton
+export default RadioButton;
